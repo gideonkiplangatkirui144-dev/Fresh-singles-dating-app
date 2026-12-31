@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#a91527">
+<meta name="description" content="FreshSingles Men & Women — thoughtful introductions for people seeking meaningful relationships worldwide.">
+<title>FreshSingles Men & Women | Meaningful Connections Worldwide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--red:#a91527;--red2:#c3293b;--ink:#171719;--muted:#66656a;--cream:#fbf8f6;--line:#e9e3e1;--white:#fff;--max:1200px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;font-weight:700;color:var(--red)}h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;margin:0 0 18px}h1{font-size:clamp(2.7rem,6vw,5.4rem);letter-spacing:-.04em}h2{font-size:clamp(2rem,4vw,3.35rem);letter-spacing:-.025em}h3{font-size:1.55rem}p{color:var(--muted);margin:0 0 18px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:4px;padding:15px 24px;background:var(--red);color:white;font-weight:700;cursor:pointer;transition:.2s}.btn:hover{background:#7f1020;transform:translateY(-1px)}.btn.light{background:white;color:var(--red)}.btn.outline{background:transparent;border:1px solid currentColor;color:var(--red)}.topbar{background:#171719;color:#fff;font-size:.78rem;padding:9px 0}.topbar .wrap{display:flex;justify-content:space-between;gap:16px}.topbar a{color:#fff;opacity:.9}.nav{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #eee}.navin{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:-.03em;font-size:1.05rem}.brandmark{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:#fff;font-family:Georgia;font-size:1.25rem}.brand small{display:block;font-size:.62rem;letter-spacing:.18em;color:var(--red);font-weight:700}.links{display:flex;align-items:center;gap:28px;font-size:.88rem;font-weight:600}.links a:hover{color:var(--red)}.navcta{display:flex;align-items:center;gap:12px}.menu{display:none;background:none;border:0;font-size:1.6rem}.hero{min-height:690px;position:relative;display:flex;align-items:center;color:#fff;background:#292124;overflow:hidden}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(16,12,15,.82) 0%,rgba(16,12,15,.58) 47%,rgba(16,12,15,.08) 100%),url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=2200&q=88') center 43%/cover no-repeat,url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=2200&q=85') center/cover no-repeat;transform:scale(1.01)}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(0,0,0,.25),transparent 45%)}.hero .wrap{position:relative;z-index:1;padding:100px 0}.hero-copy{max-width:680px}.hero .eyebrow{color:#ffb9c0}.hero h1{max-width:670px}.hero p{color:rgba(255,255,255,.88);font-size:1.12rem;max-width:560px}.hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:30px}.hero-note{font-size:.78rem;color:rgba(255,255,255,.75);margin-top:22px}.truststrip{background:var(--cream);border-bottom:1px solid var(--line)}.trustgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:27px 0}.trustitem{display:flex;gap:13px;align-items:center}.trusticon{width:42px;height:42px;display:grid;place-items:center;border:1px solid #e5cdd0;border-radius:50%;color:var(--red);font-size:1.15rem}.trustitem strong{display:block;font-size:.92rem}.trustitem span{display:block;color:var(--muted);font-size:.77rem}.section{padding:100px 0}.section.soft{background:var(--cream)}.center{text-align:center;max-width:760px;margin:0 auto 52px}.center p{max-width:650px;margin:0 auto}.split{display:grid;grid-template-columns:1fr 1fr;gap:76px;align-items:center}.photo{min-height:480px;border-radius:8px;overflow:hidden;position:relative;background:#e9d9d6}.photo img{width:100%;height:100%;min-height:480px;object-fit:cover;display:block}.photo .photo-tag{position:absolute;left:22px;bottom:22px;background:#fff;padding:14px 18px;border-left:3px solid var(--red);font-weight:700;font-size:.85rem;box-shadow:0 8px 30px #0002}.copy p{font-size:1rem}.checklist{list-style:none;padding:0;margin:25px 0}.checklist li{padding:9px 0 9px 30px;position:relative;color:#454348}.checklist li:before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:700}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{background:white;border:1px solid var(--line);border-radius:7px;overflow:hidden}.cardimg{height:230px;overflow:hidden;background:#e8d8d6}.cardimg img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.card:hover .cardimg img{transform:scale(1.04)}.cardbody{padding:26px}.cardbody p{font-size:.92rem;margin-bottom:0}.number{font-family:"Playfair Display";font-size:2.3rem;color:var(--red);margin-bottom:12px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px}.step{border-top:2px solid var(--red);padding-top:22px}.step p{font-size:.92rem}.banner{background:var(--red);color:#fff;padding:76px 0}.bannerin{display:flex;align-items:center;justify-content:space-between;gap:35px}.banner h2{max-width:720px;margin:0}.banner p{color:#f5dfe2;margin:12px 0 0}.banner .btn{white-space:nowrap}.quotegrid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.quote{padding:34px;background:#fff;border:1px solid var(--line);border-radius:7px}.quote blockquote{font-family:"Playfair Display";font-size:1.45rem;line-height:1.35;margin:0 0 20px}.quote small{color:var(--muted)}.safety{display:grid;grid-template-columns:.8fr 1.2fr;gap:55px;align-items:center}.safetybox{background:#211c1e;color:white;padding:44px;border-radius:7px}.safetybox p{color:#d6cfd1}.safetybox li{margin:10px 0;color:#f6edef}.faq{max-width:850px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:20px 0}.faq summary{font-weight:700;cursor:pointer;list-style:none;position:relative;padding-right:30px}.faq summary:after{content:"+";position:absolute;right:0;color:var(--red);font-size:1.3rem}.faq details[open] summary:after{content:"−"}.faq details p{padding-top:13px;margin:0}.footer{background:#171719;color:#fff;padding:70px 0 25px}.footergrid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:40px}.footer p,.footer a{color:#c5c0c2;font-size:.88rem}.footer h4{margin:0 0 18px;font-size:.9rem}.footerlinks{display:grid;gap:10px}.footbottom{border-top:1px solid #393538;margin-top:48px;padding-top:22px;display:flex;justify-content:space-between;gap:20px;color:#aaa;font-size:.78rem}.modal{position:fixed;inset:0;background:#110e10c9;z-index:50;display:none;align-items:center;justify-content:center;padding:20px;overflow:auto}.modal.open{display:flex}.modalbox{width:min(720px,100%);background:white;border-radius:8px;padding:34px;position:relative;margin:auto}.close{position:absolute;right:18px;top:15px;border:0;background:none;font-size:1.7rem;cursor:pointer}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:grid;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:.8rem;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:12px;border:1px solid #d9d2d3;border-radius:4px;background:#fff}.field textarea{min-height:95px;resize:vertical}.formnote{font-size:.78rem;margin:12px 0}.mobileonly{display:none}
+@media(max-width:850px){.links{display:none;position:absolute;top:82px;left:0;right:0;background:#fff;padding:22px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.links.show{display:flex}.menu{display:block}.navcta .btn{display:none}.hero{min-height:650px}.hero:before{background-position:58% center}.trustgrid{grid-template-columns:1fr;gap:15px}.split,.safety{grid-template-columns:1fr;gap:38px}.split.reverse .photo{order:0}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr;gap:20px}.bannerin{display:block}.banner .btn{margin-top:25px}.footergrid{grid-template-columns:1fr 1fr}.section{padding:75px 0}}
+@media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.topbar .wrap{justify-content:center}.topbar .topright{display:none}.navin{height:72px}.links{top:72px}.brand{font-size:.9rem}.brandmark{width:37px;height:37px}.hero{min-height:690px}.hero:before{background-image:linear-gradient(90deg,rgba(16,12,15,.82),rgba(16,12,15,.38)),url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1100&q=85');background-position:58% center}.hero .wrap{padding:80px 0}.hero p{font-size:1rem}.hero-actions .btn{width:100%}.cards,.quotegrid,.footergrid{grid-template-columns:1fr}.photo,.photo img{min-height:360px}.cardimg{height:220px}.section{padding:65px 0}.modalbox{padding:28px 20px}.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.footbottom{display:block}.footbottom span{display:block;margin-top:8px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Meaningful introductions. A world of possibility.</span><span class="topright"><a href="#safety">Your privacy matters</a> &nbsp; · &nbsp; <a href="#contact">Contact our team</a></span></div></div>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="#home"><span class="brandmark">F</span><span>FreshSingles<small>MEN & WOMEN · WORLDWIDE</small></span></a>
+<nav class="links" id="navlinks"><a href="#approach">Our approach</a><a href="#how">How it works</a><a href="#stories">Relationships</a><a href="#safety">Trust & safety</a><a href="#faq">FAQs</a></nav>
+<div class="navcta"><a class="btn" href="#apply" data-open>Start your enquiry <span>→</span></a><button class="menu" id="menu" aria-label="Open menu">☰</button></div>
+</div></header>
+
+<main id="home">
+<section class="hero"><div class="wrap"><div class="hero-copy">
+<div class="eyebrow">A more thoughtful way to meet</div>
+<h1>Make room for a love that lasts.</h1>
+<p>Real connection begins with understanding. Tell us what matters to you, and let FreshSingles help you take the next step towards a meaningful relationship.</p>
+<div class="hero-actions"><a class="btn light" href="#apply" data-open>Begin your introduction <span>→</span></a><a class="btn outline" style="color:#fff;border-color:#ffffffaa" href="#approach">Discover our approach</a></div>
+<div class="hero-note">For adults 18+ · Personal introductions · Worldwide enquiries</div>
+</div></div></section>
+
+<section class="truststrip"><div class="wrap trustgrid">
+<div class="trustitem"><div class="trusticon">♡</div><div><strong>Intentional connections</strong><span>Start with what matters to you</span></div></div>
+<div class="trustitem"><div class="trusticon">◎</div><div><strong>Personal attention</strong><span>A human-led enquiry process</span></div></div>
+<div class="trustitem"><div class="trusticon">⌑</div><div><strong>Privacy considered</strong><span>Your details handled with care</span></div></div>
+</div></section>
+
+<section class="section" id="approach"><div class="wrap split">
+<div class="photo"><img loading="lazy" src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1100&q=85" alt="A couple enjoying a romantic moment together"><div class="photo-tag">A connection built on more than a first impression.</div></div>
+<div class="copy"><div class="eyebrow">The FreshSingles approach</div><h2>Because the right connection is about so much more.</h2>
+<p>At FreshSingles Men & Women, we believe meaningful relationships begin with shared intentions, honest conversations and the things that make two people feel understood.</p>
+<p>Our introduction process starts with you: your values, the relationship you hope to build, and the qualities you appreciate in a partner.</p>
+<ul class="checklist"><li>Share your relationship intentions</li><li>Tell us about your interests and values</li><li>Describe the kind of person you hope to meet</li><li>Our team will contact you about the next steps</li></ul>
+<a class="btn" href="#apply" data-open>Tell us about yourself →</a>
+</div></div></section>
+
+<section class="section soft"><div class="wrap"><div class="center"><div class="eyebrow">A world of possibilities</div><h2>One world. Different stories. Meaningful connections.</h2><p>Whether your hopes lead you across town or across borders, begin with an open conversation about the relationship you want.</p></div>
+<div class="cards">
+<article class="card"><div class="cardimg"><img loading="lazy" src="https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=900&q=85" alt="Couple sharing a happy outdoor moment"></div><div class="cardbody"><h3>Shared values</h3><p>Look beyond surface details and consider the values, outlook and goals that matter in a lasting partnership.</p></div></article>
+<article class="card"><div class="cardimg"><img loading="lazy" src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?auto=format&fit=crop&w=900&q=85" alt="People spending time together outdoors"></div><div class="cardbody"><h3>Life in common</h3><p>Talk about the interests, everyday rhythms and experiences you would love to share with someone.</p></div></article>
+<article class="card"><div class="cardimg"><img loading="lazy" src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85" alt="A couple embracing warmly"></div><div class="cardbody"><h3>Across borders</h3><p>Let us know which countries and cultures you are open to exploring as part of your introduction journey.</p></div></article>
+</div></div></section>
+
+<section class="section" id="how"><div class="wrap"><div class="center"><div class="eyebrow">Simple, personal, considered</div><h2>Your introduction journey starts here.</h2><p>A clear process helps us understand what you are looking for and explain the next steps before you make a decision.</p></div>
+<div class="steps">
+<div class="step"><div class="number">01</div><h3>Tell us about you</h3><p>Complete a short enquiry with your age, location, interests and the kind of relationship you are seeking.</p></div>
+<div class="step"><div class="number">02</div><h3>We discuss your preferences</h3><p>Our team receives your enquiry and contacts you to clarify your preferences, service details and any applicable fee.</p></div>
+<div class="step"><div class="number">03</div><h3>Decide your next step</h3><p>Review the information and payment instructions before choosing whether to proceed with the introduction service.</p></div>
+</div></div></section>
+
+<section class="banner"><div class="wrap bannerin"><div><h2>Ready to take a thoughtful first step?</h2><p>Tell us what you are hoping to find. Your story starts with a conversation.</p></div><a class="btn light" href="#apply" data-open>Start your enquiry →</a></div></section>
+
+<section class="section soft" id="stories"><div class="wrap"><div class="center"><div class="eyebrow">The relationship you hope to build</div><h2>Make space for your next chapter.</h2><p>Every relationship has its own story. Begin by being clear about the kind of connection you want to create.</p></div>
+<div class="quotegrid"><div class="quote"><blockquote>“I want a relationship where kindness, honesty and laughter are part of everyday life.”</blockquote><small>Think about the values you want to share.</small></div><div class="quote"><blockquote>“I am ready to meet someone who is intentional about building a future together.”</blockquote><small>Be open about your hopes and intentions.</small></div></div>
+<p style="text-align:center;font-size:.78rem;margin-top:18px">Illustrative examples only; these are not customer testimonials.</p>
+</div></section>
+
+<section class="section" id="safety"><div class="wrap safety"><div><div class="eyebrow">Trust, respect & safety</div><h2>Your comfort comes first.</h2><p>Dating and introductions should always be approached with care. Take time to get to know someone, protect your personal information and never feel pressured to send money to another member.</p><a class="btn outline" href="#faq">Read our guidance</a></div>
+<div class="safetybox"><h3>Keep these principles in mind</h3><p>Good connections are built with respect, honesty and clear boundaries.</p><ul><li>Our service is for adults aged 18 and above.</li><li>Do not share passwords, PINs or financial account details.</li><li>Never send money to someone you have not met and independently verified.</li><li>Tell our team if an interaction makes you feel uncomfortable.</li><li>We will explain any service fee and next steps before you decide to pay.</li></ul></div>
+</div></section>
+
+<section class="section soft" id="faq"><div class="wrap"><div class="center"><div class="eyebrow">Questions, answered</div><h2>Frequently asked questions</h2><p>A few helpful details before you send your enquiry.</p></div><div class="faq">
+<details><summary>Is FreshSingles a public dating app?</summary><p>No. This website is an enquiry-based introduction service. There are no public member profiles, member login pages or self-service accounts in this version.</p></details>
+<details><summary>Who can submit an enquiry?</summary><p>Only adults aged 18 or older. We may ask you to confirm your age before proceeding.</p></details>
+<details><summary>How do I get started?</summary><p>Use the enquiry form to tell us about yourself and your preferences. Your details will be prepared in a WhatsApp message to our team so you can review and send it.</p></details>
+<details><summary>Do I pay immediately on this website?</summary><p>No payment is collected by this website. Our team will explain the service, applicable fee, currency and payment instructions before you decide whether to proceed.</p></details>
+<details><summary>Does submitting an enquiry guarantee a match?</summary><p>No. An enquiry is a request to discuss the service, not a guarantee that a suitable introduction or relationship will result.</p></details>
+<details><summary>How is my information shared?</summary><p>When you submit the form, your browser opens WhatsApp with a pre-filled message to our team. You can review it and choose whether to send it. Do not include sensitive financial information.</p></details>
+</div></div></section>
+
+<section class="section" id="contact"><div class="wrap center"><div class="eyebrow">Start a conversation</div><h2>Tell us what meaningful looks like to you.</h2><p>Send an enquiry and our team can follow up with information about the introduction process.</p><div style="margin-top:28px"><a class="btn" href="#apply" data-open>Begin your enquiry →</a></div></div></section>
+</main>
+
+<footer class="footer"><div class="wrap"><div class="footergrid">
+<div><a class="brand" href="#home" style="color:white"><span class="brandmark">F</span><span>FreshSingles<small style="color:#f2aab2">MEN & WOMEN · WORLDWIDE</small></span></a><p style="margin-top:22px;max-width:310px">Thoughtful introductions for adults seeking meaningful relationships, wherever life may lead.</p></div>
+<div><h4>Explore</h4><div class="footerlinks"><a href="#approach">Our approach</a><a href="#how">How it works</a><a href="#stories">Relationships</a><a href="#faq">FAQs</a></div></div>
+<div><h4>Helpful information</h4><div class="footerlinks"><a href="#safety">Trust & safety</a><a href="#faq">Privacy & enquiries</a><a href="#contact">Contact</a></div></div>
+<div><h4>Get in touch</h4><div class="footerlinks"><a href="https://wa.me/254186214081" target="_blank" rel="noopener">WhatsApp our team</a><a href="#apply" data-open>Send an enquiry</a><span style="color:#c5c0c2;font-size:.88rem">Worldwide enquiries · Adults 18+</span></div></div>
+</div><div class="footbottom"><span>© <span id="year"></span> FreshSingles Men & Women. All rights reserved.</span><span>Designed for meaningful connections. · <a href="#safety">Safety first</a></span></div></div></footer>
+
+<div class="modal" id="apply" role="dialog" aria-modal="true" aria-labelledby="formtitle"><div class="modalbox"><button class="close" id="close" aria-label="Close">×</button><div class="eyebrow">Your first step</div><h2 id="formtitle" style="font-size:2.2rem">Tell us about yourself.</h2><p>Complete the enquiry below. You will be able to review the message in WhatsApp before sending it.</p>
+<form id="enquiry"><div class="formgrid">
+<div class="field"><label for="name">Full name *</label><input id="name" required autocomplete="name" placeholder="Your full name"></div>
+<div class="field"><label for="age">Age *</label><input id="age" type="number" min="18" max="100" required placeholder="18 or above"></div>
+<div class="field"><label for="country">Country *</label><input id="country" required autocomplete="country-name" placeholder="Your country"></div>
+<div class="field"><label for="contact">WhatsApp number or email *</label><input id="contact" required placeholder="How can we reach you?"></div>
+<div class="field"><label for="looking">I am interested in *</label><select id="looking" required><option value="">Choose one</option><option>Men</option><option>Women</option><option>Men or women</option></select></div>
+<div class="field"><label for="relationship">Relationship sought *</label><select id="relationship" required><option value="">Choose one</option><option>Serious relationship</option><option>Marriage-minded relationship</option><option>Long-term companionship</option><option>Still exploring</option></select></div>
+<div class="field"><label for="agepref">Preferred age range</label><input id="agepref" placeholder="e.g. 30–45"></div>
+<div class="field"><label for="countries">Preferred country/countries</label><input id="countries" placeholder="e.g. Kenya, UK, worldwide"></div>
+<div class="field full"><label for="interests">Your interests, values and hobbies</label><textarea id="interests" placeholder="What do you enjoy? What matters to you?"></textarea></div>
+<div class="field full"><label for="ideal">Describe the person you hope to meet *</label><textarea id="ideal" required placeholder="Tell us about the qualities you value in a partner."></textarea></div>
+<div class="field full"><label style="display:flex;gap:10px;align-items:flex-start;font-weight:500"><input type="checkbox" id="consent" required style="width:auto;margin-top:4px"> I confirm I am 18 or older and agree to share these enquiry details with FreshSingles through WhatsApp.</label></div>
+</div><p class="formnote">Your message opens in WhatsApp. You must press Send there. Do not include passwords, PINs or bank details.</p><button class="btn" type="submit" style="width:100%">Continue to WhatsApp →</button></form></div></div>
+<script>
+const modal=document.getElementById('apply');
+function openForm(e){if(e)e.preventDefault();modal.classList.add('open');document.body.style.overflow='hidden'}
+function closeForm(){modal.classList.remove('open');document.body.style.overflow=''}
+document.querySelectorAll('[data-open]').forEach(a=>a.addEventListener('click',openForm));
+document.getElementById('close').addEventListener('click',closeForm);
+modal.addEventListener('click',e=>{if(e.target===modal)closeForm()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeForm()});
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('show'));
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('show')));
+document.getElementById('year').textContent=new Date().getFullYear();
+// If an image URL is unavailable, switch to a second hosted photograph.
+document.querySelectorAll('img').forEach(img=>{
+  img.addEventListener('error',()=>{
+    if(img.dataset.fallbackUsed) return;
+    img.dataset.fallbackUsed='1';
+    img.src='https://images.unsplash.com/photo-1511895426328-dc8714191300?auto=format&fit=crop&w=1100&q=85';
+  },{once:true});
+});
+document.getElementById('enquiry').addEventListener('submit',e=>{
+ e.preventDefault();
+ const age=Number(document.getElementById('age').value);
+ if(age<18){alert('This service is for adults aged 18 and above.');return}
+ const fields=[['Full name','name'],['Age','age'],['Country','country'],['Contact','contact'],['Interested in','looking'],['Relationship sought','relationship'],['Preferred age range','agepref'],['Preferred countries','countries'],['Interests and values','interests'],['Ideal partner','ideal']];
+ let msg='FRESHSINGLES MEN & WOMEN — NEW ENQUIRY\n\n';
+ fields.forEach(([label,id])=>{const value=document.getElementById(id).value.trim();if(value)msg+=label+': '+value+'\n'});
+ msg+='\nI confirm I am 18 or older and consent to sharing this enquiry.';
+ window.open('https://wa.me/254186214081?text='+encodeURIComponent(msg),'_blank','noopener');
+});
+</script>
+</body></html>
